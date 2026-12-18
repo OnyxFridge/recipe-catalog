@@ -1,0 +1,11 @@
+{
+  "css.lint.unknownAtRules": "ignore",
+  "editor.formatOnSave": true,
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+  "tailwindCSS.experimental.classRegex": [
+    ["[a-zA-Z]*(Classes|Styles|Class)\\s*[:=]\\s*['\"`]([^'\"`]*)['\"`]"]
+  ],
+  "typescript.tsdk": "node_modules/typescript/lib"
+}
